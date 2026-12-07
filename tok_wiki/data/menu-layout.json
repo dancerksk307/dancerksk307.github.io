@@ -3,8 +3,8 @@
   "rows": [
     [
       "hole",
+      "tears",
       "gurioku",
-      "hinokkusu",
       "iwarokku",
       "frox",
       "lynel",
@@ -14,7 +14,7 @@
       "_toggle",
       "hokora",
       "hokorachallenge",
-      "tower",
+      "god_statue",
       "cave",
       "well",
       "korok"
@@ -30,18 +30,18 @@
     ],
     [
       "kanban",
-      "village",
+      "tower",
       "stables",
       "dungeon",
       "sage",
-      "god_statue",
+      null,
       "map"
     ],
     [
       "zonai",
       "fairy",
       "ancienttablet",
-      "tears",
+      "village",
       "battery",
       "seiren",
       "blacksmith"
@@ -49,15 +49,15 @@
     [
       "morudora",
       "ierokku",
-      null,
-      null,
+      "block",
+      "hinokkusu",
       "iwa_oct",
       "boss_temple",
       "koga"
     ],
     [
       "area",
-      "block",
+      null,
       null,
       null,
       null,
